@@ -1,0 +1,14 @@
+name = "brandops"
+compatibility_date = "2025-03-01"
+compatibility_flags = ["nodejs_compat"]
+
+# OpenNext Cloudflare binding target
+main = ".open-next/worker.js"
+
+[assets]
+directory = ".open-next/assets"
+binding = "ASSETS"
+
+# Free plan: up to 5 crons. Wake Inngest/API only (keep CPU tiny).
+[triggers]
+crons = ["*/5 * * * *"]
