@@ -1,0 +1,12 @@
+name = "brandops"
+compatibility_date = "2025-04-01"
+compatibility_flags = ["nodejs_compat"]
+
+# Cloudflare Cron Triggers — wake only (≤5 on free). Hits /api/cron/tick.
+# Configure the production route URL in the Cloudflare dashboard or Pages cron.
+# [triggers]
+# crons = ["*/5 * * * *"]
+
+[vars]
+# Non-secret defaults only. Put secrets via `wrangler secret put`.
+META_GRAPH_VERSION = "v21.0"
